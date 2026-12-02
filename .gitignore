@@ -2,6 +2,7 @@
 .vscode/
 dist/
 test-results/
+.env*
 
 # Yarn
 node_modules/
